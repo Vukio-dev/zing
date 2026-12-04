@@ -34,7 +34,7 @@ You can install Zing using pre-built binaries or compile it from source.
 Run the following in your terminal to download and install the latest release
 
 ```bash
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/000Volk000/zing/releases/latest/download/zing-art-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Vukio-dev/zing/releases/latest/download/zing-art-installer.sh | sh
 ```
 
 #### Windows
@@ -42,7 +42,7 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/000Volk000/zing/release
 Run this in PowerShell
 
 ```PowerShell
-irm https://github.com/000Volk000/zing/releases/latest/download/zing-art-installer.ps1 | iex
+irm https://github.com/Vukio-dev/zing/releases/latest/download/zing-art-installer.ps1 | iex
 ```
 
 ### Package Managers
@@ -50,7 +50,7 @@ irm https://github.com/000Volk000/zing/releases/latest/download/zing-art-install
 #### Homebrew
 
 ```bash
-brew install 000Volk000/zing/zing-art
+brew install Vukio-dev/zing/zing-art
 ```
 
 ### From Source
@@ -64,7 +64,7 @@ cargo install zing-art
 Or build it from the repository:
 
 ```bash
-git clone https://github.com/000Volk000/zing.git
+git clone https://github.com/Vukio-dev/zing.git
 cd zing
 cargo install --path .
 ```
@@ -108,6 +108,6 @@ The software stays out of your way. No distractions. Just the number you need to
 
 ## License
 
-Created under the MIT License. See [LICENSE](https://github.com/000Volk000/zing/blob/main/LICENSE) for more information.
+Created under the MIT License. See [LICENSE](https://github.com/Vukio-dev/zing/blob/main/LICENSE) for more information.
 
 Created by [Darío Martínez Kostyuk](https://linktree.volkhost.es/) - 2025
